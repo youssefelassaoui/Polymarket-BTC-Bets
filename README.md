@@ -1,1 +1,1 @@
-# polymarket_bet_bot
+# Polymarket BTC Bets
